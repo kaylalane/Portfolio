@@ -46,37 +46,6 @@ export default function Projects() {
       <section className="project">
         <div className="project__information">
           <div className="details-box">
-            <h3 className="project__title">Fullstack MERN Blog</h3>
-            <ul className="tech__list">
-              <li>MongoDB</li>
-              <li>Express</li>
-              <li>React.js</li>
-              <li>Node.js</li>
-            </ul>
-            A full-stack blog using Nginx as the web server, PM2 as the process
-            manager and the frontend is served statically. Users can create an
-            account, comment on posts, and like posts. This blog is mostly for
-            show.
-            <div className=" project-links">
-              <Link
-                href="https://kaylalane.me"
-                aria-label={"Link to deployed website of "}
-                className={animations.raised_hover}
-                target="_blank"
-                rel="noreferrer"
-              >
-                <FaLink size={30} />
-              </Link>
-            </div>
-          </div>
-        </div>
-
-        <img src="/mern.png" className="project__image" />
-      </section>
-
-      <section className="project">
-        <div className="project__information">
-          <div className="details-box">
             <h3 className="project__title">Project Management</h3>
             <ul className="tech__list">
               <li>Next JS</li>
